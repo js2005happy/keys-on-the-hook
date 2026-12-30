@@ -15,8 +15,8 @@ import os
 # were left doing their one job.
 SENTENCE = (
     "You said 'just popping out for milk' in slippers and yesterday's "
-    "hoodie, so we stayed on the hook by the door like the responsible "
-    "adults here, and somehow we're the ones in trouble?"
+    "hoodie, so we stayed on the hook by the door like the only "
+    "responsible adults in this relationship, and we're the ones in trouble?"
 )
 
 
